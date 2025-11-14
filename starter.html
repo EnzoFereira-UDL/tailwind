@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ejercicio Tailwind + Flexbox</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-slate-100 text-slate-800">
+    <main class="container mx-auto p-6">
+        <!-- PARTE A: Tarjeta de perfil -->
+        <section class="min-h-[70vh] flex items-center justify-center mb-12">
+            <article
+                class="bg-white p-6 rounded-2xl shadow-lg max-w-[420px] w-full flex flex-col sm:flex-row items-center gap-6">
+                <!-- Imagen de perfil -->
+                <img src="https://picsum.photos/96" alt="Foto de perfil"
+                    class="w-24 h-24 rounded-full object-cover shadow-md" />
+                <!-- Bloque de texto -->
+                <div class="flex-1 text-center sm:text-left">
+                    <h2 class="text-xl font-semibold text-slate-900">Ana García Martínez</h2>
+                    <p class="text-sm text-slate-600 mt-1">Desarrolladora Frontend Jr.</p>
+                    <p class="mt-3 text-slate-700 text-sm leading-relaxed">
+                        Apasionada por crear interfaces web intuitivas y accesibles.
+                        Me encanta aprender nuevas tecnologías y resolver problemas
+                        complejos con código limpio y eficiente.
+                    </p>
+                </div>
+                <!-- Bloque de acciones (botones) -->
+                <div class="flex gap-3 order-[-1] sm:order-none flex-col sm:flex-col">
+                    <button class="px-4 py-2 rounded-xl bg-slate-900 text-white hover:bg-slate-800 transition-colors">
+                        Seguir
+                    </button>
+                    <button class="px-4 py-2 rounded-xl border border-slate-300 hover:bg-slate-50 transition-colors">
+                        Mensaje
+                    </button>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- PARTE B: Mini Dashboard -->
+    <div class="flex min-h-screen">
+        <!-- Sidebar -->
+        <aside class="hidden md:flex w-64 flex-col bg-slate-900 text-white">
+            <div class="p-4 text-lg font-semibold border-b border-slate-700">
+                🚀 MiApp
+            </div>
+            <nav class="flex-1 p-4 space-y-2">
+                <a class="block px-3 py-2 rounded-lg hover:bg-slate-800 transition-colors" href="#">
+                    📊 Dashboard
+                </a>
+                <a class="block px-3 py-2 rounded-lg hover:bg-slate-800 transition-colors" href="#">
+                    📚 Cursos
+                </a>
+                <a class="block px-3 py-2 rounded-lg hover:bg-slate-800 transition-colors" href="#">
+                    ⚙️ Ajustes
+                </a>
+                <a class="block px-3 py-2 rounded-lg hover:bg-slate-800 transition-colors" href="#">
+                    👤 Perfil
+                </a>
+            </nav>
+            <div class="p-4 border-t border-slate-700 text-sm text-slate-400">
+                Usuario activo
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <div class="flex-1 flex flex-col">
+            <!-- Header -->
+            <header class="flex items-center justify-between p-4 border-b bg-white shadow-sm">
+                <h1 class="text-xl font-semibold text-slate-900">Mi Panel de Control</h1>
+                <div class="flex items-center gap-3">
+                    <button
+                        class="px-3 py-2 rounded-lg border border-slate-300 hover:bg-slate-50 transition-colors text-sm">
+                        🔔 Notificaciones
+                    </button>
+                    <img src="https://picsum.photos/48" alt="Avatar del usuario"
+                        class="w-10 h-10 rounded-full object-cover shadow" />
+                </div>
+            </header>
+
+            <!-- Content -->
+            <section class="flex-1 p-6 bg-slate-50">
+                <div class="mb-6">
+                    <h2 class="text-2xl font-bold text-slate-900">Estadísticas</h2>
+                    <p class="text-slate-600 mt-1">Resumen de tu actividad reciente</p>
+                </div>
+
+                <div class="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+                    <article class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-semibold text-lg text-slate-900">Usuarios Activos</h3>
+                            <span class="text-2xl">👥</span>
+                        </div>
+                        <p class="text-3xl font-bold text-slate-900">1,234</p>
+                        <p class="text-slate-600 text-sm mt-2">+12% desde el mes pasado</p>
+                    </article>
+
+                    <article class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-semibold text-lg text-slate-900">Ventas Totales</h3>
+                            <span class="text-2xl">💰</span>
+                        </div>
+                        <p class="text-3xl font-bold text-slate-900">$45,678</p>
+                        <p class="text-slate-600 text-sm mt-2">+8% desde el mes pasado</p>
+                    </article>
+
+                    <article class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-semibold text-lg text-slate-900">Proyectos</h3>
+                            <span class="text-2xl">📁</span>
+                        </div>
+                        <p class="text-3xl font-bold text-slate-900">28</p>
+                        <p class="text-slate-600 text-sm mt-2">5 completados esta semana</p>
+                    </article>
+
+                    <article class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-semibold text-lg text-slate-900">Tareas Pendientes</h3>
+                            <span class="text-2xl">✅</span>
+                        </div>
+                        <p class="text-3xl font-bold text-slate-900">42</p>
+                        <p class="text-slate-600 text-sm mt-2">15 de alta prioridad</p>
+                    </article>
+
+                    <article class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-semibold text-lg text-slate-900">Mensajes</h3>
+                            <span class="text-2xl">💬</span>
+                        </div>
+                        <p class="text-3xl font-bold text-slate-900">89</p>
+                        <p class="text-slate-600 text-sm mt-2">23 sin leer</p>
+                    </article>
+
+                    <article class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-semibold text-lg text-slate-900">Rendimiento</h3>
+                            <span class="text-2xl">📈</span>
+                        </div>
+                        <p class="text-3xl font-bold text-slate-900">94%</p>
+                        <p class="text-slate-600 text-sm mt-2">Excelente desempeño</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="p-4 text-center text-slate-500 bg-white border-t text-sm">
+                © 2025 MiApp. Todos los derechos reservados.
+            </footer>
+        </div>
+    </div>
+</body>
+
+</html>
